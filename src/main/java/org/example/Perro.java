@@ -2,13 +2,15 @@ package org.example;
 
 // Perro.java
 public class Perro extends Animal {
+    private String raza;
 
-    public Perro(String nombre, int edad) {
+    public Perro(String nombre, int edad, String raza) {
         super(nombre, edad);
+        this.raza = raza;
     }
 
     @Override
     public void hacerSonido() {
-        System.out.println(nombre + " dice: ¡Guau!");
+        System.out.println(nombre + " (" + raza + ") dice: ¡Guau!");
     }
 }
